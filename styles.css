@@ -777,6 +777,35 @@ a {
   color: #94A3B8;
 }
 
+/* ---------- Fleet Gallery ---------- */
+.fleet-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.fleet-photo {
+  margin: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background-color: var(--white);
+}
+
+.fleet-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.fleet-photo figcaption {
+  padding: 12px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--blue-950);
+  border-top: 1px solid var(--border-light);
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 960px) {
   .hero-grid,
@@ -808,6 +837,10 @@ a {
   .quotes-grid {
     grid-template-columns: 1fr;
     gap: 28px;
+  }
+
+  .fleet-gallery {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
@@ -842,7 +875,8 @@ a {
     gap: 6px;
   }
 
-  .form-row-2 {
+  .form-row-2,
+  .fleet-gallery {
     grid-template-columns: 1fr;
   }
 
